@@ -1,12 +1,12 @@
 # PhD programs for fall 2027: long list
 
-Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 17 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
+Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 19 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
 
 ## How to read this
 
 **What the second pass changed.** Almost every fee, IELTS minimum, and funding figure is now verified. Every PI named below was checked on a faculty or university page. Four earlier names were wrong for Ivan and are replaced: Robert Young (SFU) is retired, Glen Kellogg (VCU) is emeritus, Adam Frankel (UBC) is a biochemist, and Avena Ross (Queen's) runs a biosynthesis lab trained in microbiology and molecular biology. Queen's, Memorial, and Kansas State moved off the list.
 
-**Gaps that remain.** A few cells still say "not verified." These pages either blocked automated reading or do not publish the figure (Toronto Chemistry, Ottawa, Purdue's fee and funding, Iowa's fee and English minimum, Utah Chemistry's stipend). Do not pay a fee on the strength of an unverified cell.
+**Gaps that remain.** A few cells still say "not verified." These pages either blocked automated reading or do not publish the figure (Toronto Chemistry, Ottawa, Purdue's funding, Iowa's fee and English minimum, Utah Chemistry's stipend). Do not pay a fee on the strength of an unverified cell.
 
 **Dates without a year.** Where a page says "February 1" and not "February 1, 2027," the entry says "(no year on page)." Treat those as the usual annual date, to confirm.
 
@@ -213,7 +213,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 | U3 | **[VCU, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharmacy.vcu.edu/programs/pharmaceutical-sciences/phd/medicinal-chemistry/)** | February 1 (final May 1) | 75 | Safety |
 | U4 | **[Rutgers, Medicinal Chemistry PhD](https://pharmacy.rutgers.edu/programs/graduate-program-in-medicinal-chemistry/med-chem-apply/)** | February 1 | 70 | Target |
 | U5 | **[Kentucky, Pharmaceutical Sciences PhD](https://pharmacy.uky.edu/apply/phd-program/phd-how-apply)** | December 15, 2026 | 75 | Target |
-| U6 | **[Purdue, Medicinal Chemistry and Molecular Pharmacology PhD](https://www.mcmp.purdue.edu/graduateprogram/admission)** | January 1 (preferred December 2) | not verified | Lottery |
+| U6 | **[Purdue, Medicinal Chemistry and Molecular Pharmacology PhD](https://www.mcmp.purdue.edu/graduateprogram/admission)** | January 1 (preferred December 2) | 75 | Lottery |
 | U8 | **[Utah, Chemistry PhD](https://www.chemistry.utah.edu/application-information/)** | February 1 (priority December 1) | 65 | Target |
 | U9 | **[Mississippi, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharm.olemiss.edu/bms/?p=26)** | February 1 | 60 | Safety |
 | U10 | **[Iowa, Pharmacy PhD, Drug Discovery and Experimental Therapeutics](https://grad.admissions.uiowa.edu/node/1196)** | February 1 priority (last cycle) | not verified | Safety |
@@ -291,7 +291,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 - **Tier:** Lottery
 - **Deadline:** December 2 preferred. January 1 final, all materials (no year on page)
 - **Letters:** 3
-- **Fee:** Not verified. The page says a fee applies but gives no amount
+- **Fee:** $75 for international applicants (Purdue graduate school). One fee covers up to two program choices on the same application
 - **GRE:** Optional
 - **English:** Graduate school minimum IELTS 7 overall, reading 6.5. Other band minimums not captured. The department prefers 7.0 overall and 7.0 speaking but considers applicants below that. TA certification needs IELTS speaking 8, otherwise Purdue's oral English test
 - **Funding:** Not verified
@@ -368,13 +368,15 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 - **[MIT, Chemical Engineering PhD](https://cheme.mit.edu/academics/faqs).** Dropped. Deadline December 1, with all materials due by then. The page also says a completed bachelor's degree is the educational requirement.
 - **[MIT, Biological Engineering PhD](https://oge.mit.edu/programs/biological-engineering/).** Dropped. Deadline December 1, and the labs are mostly not chemistry-led.
 - **[MIT, Computational and Systems Biology PhD](https://oge.mit.edu/programs/computational-and-systems-biology/).** Dropped. Deadline December 1, and the program is not chemistry-led.
+- **[Purdue, Chemistry PhD](https://www.chem.purdue.edu/admissions/application.html).** Dropped. The department FAQ asks for IELTS speaking 7, and his is 6.5. That FAQ is partly outdated, so ask chemoffice@purdue.edu if you want it reconsidered. The deadline is also tight: December 1, 2026, with complete applications by December 15 considered but not guaranteed. It could have been added to the MCMP application at no extra fee.
+- **[Purdue, Interdisciplinary Life Science PhD (PULSe)](https://purdue.edu/academics/ogsps/pulse/admissions/admission.html).** Dropped. Deadline December 1, and it is a life sciences program, though it has a Chemical Biology training group.
 - **Montréal and Laval.** Not researched. Both teach primarily in French.
 
 ## Provisional sort
 
 The Tier column is my judgment, not a verified fact. "Safety" follows the criteria file: three papers from an MSc put him near the top of the pool. Canadian safeties are applied to only after a PI says yes.
 
-**Fees.** Verified fees add up to CAD 1,322.88 for ten Canadian programs (all except Victoria) and USD 615 for eight US programs (all except Purdue and Iowa). Picking 10 to 12 from this list lands near the $1,200 budget only if the higher Canadian fees are paid after a PI says yes. UBC Pharmaceutical Sciences ($168.25) is above the $160 line.
+**Fees.** Verified fees add up to CAD 1,322.88 for ten Canadian programs (all except Victoria) and USD 690 for nine US programs (all except Iowa). Picking 10 to 12 from this list lands near the $1,200 budget only if the higher Canadian fees are paid after a PI says yes. UBC Pharmaceutical Sciences ($168.25) is above the $160 line.
 
 ## Timeline
 
@@ -435,7 +437,6 @@ Each PI email asks two things: is there an opening for fall 2027, and will the o
 
 **By January 1, 2027**
 
-- [ ] Check Purdue's application fee in the application portal.
 - [ ] Submit Purdue, if kept.
 
 **By January 3, 2027**
@@ -496,7 +497,7 @@ Pages read on November 30, 2026. Program admissions pages are linked from each p
 - VCU: [graduate English minimum](https://bulletin.vcu.edu/graduate/study/admission-graduate-study/international-students/), [assistantships](https://pharmacy.vcu.edu/information-for/current-students/fund-your-degree/assistantships/), [funding by February 1](https://pharmacy.vcu.edu/information-for/current-students/fund-your-degree/), [Medicinal Chemistry faculty](https://pharmacy.vcu.edu/departments/medicinal-chemistry/faculty-and-staff/)
 - Rutgers: [graduate English requirement and exemption](https://grad.rutgers.edu/node/535), [program faculty](https://pharmacy.rutgers.edu/programs/graduate-program-in-medicinal-chemistry/graduate-program-in-medicinal-chemistry-faculty-and-staff), [Jun Wang lab](https://sites.rutgers.edu/jun-wang-lab/)
 - Kentucky: [international application fee](https://online.uky.edu/how-apply), [GRE](https://uky.edu/academics/doctoral/college-pharmacy/pharmaceutical-sciences-graduate), [tuition and aid](https://pharmacy.uky.edu/apply/phd-program/tuition-aid), [Zhan](https://pharmacy.uky.edu/people/chang-guo-zhan), [Prisinzano](https://scholars.uky.edu/en/projects/investigation-of-neoclerodanes-as-novel-opioid-ligands/fingerprints/)
-- Purdue: [graduate requirements](https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/medicinal-chemistry-and-molecular-pharmacology), [Flaherty](https://www.mcmp.purdue.edu/faculty/dflaher), [MCMP faculty by area](https://www.mcmp.purdue.edu/faculty/disease-area/cancer)
+- Purdue: [application fee](https://purdue.edu/academics/ogsps/admissions/how-to-apply/apply-fee.html), [Chemistry FAQ](https://www.chem.purdue.edu/faq/), [graduate requirements](https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/medicinal-chemistry-and-molecular-pharmacology), [Flaherty](https://www.mcmp.purdue.edu/faculty/dflaher), [MCMP faculty by area](https://www.mcmp.purdue.edu/faculty/disease-area/cancer)
 - Utah: [ITA clearance for TA tuition benefit](https://mech.utah.edu/?p=1210317), [Chemistry teaching fellowships](https://chem.utah.edu/graduate/application.php), [Looper](https://chem.utah.edu/directory/looper), [Rainier](https://chem.utah.edu/directory/rainier/research-group)
 - Mississippi: [graduate application fee](https://gradschool.olemiss.edu/prospective-students/overview-of-application-process), [GRE](https://pharmacy.olemiss.edu/medchem/?p=6), [Colby](https://olemiss.edu/profiles/dacolby.php), [Doerksen](https://olemiss.edu/bms/research/)
 - Iowa: [Pharmacy how to apply](https://pharmacy.uiowa.edu/node/956), [Kerns](https://pharmacy.uiowa.edu/people/robert-kerns), [Jin](https://pharmacy.uiowa.edu/directory/person/zhendong-jin)

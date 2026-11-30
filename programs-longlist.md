@@ -13,7 +13,7 @@ Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. This is 
 **Three hard requirements cannot be settled from web pages for almost any program.** They need an email before a fee is paid.
 
 1. **Requirement 1, tuition in Canada.** Most Canadian departments pay one stipend, and the student pays tuition out of it. Queen's, McMaster, and Calgary say so on their pages. By the criteria file these programs stay in only if a PI or the department confirms full support in writing. UBC Chemistry is the one Canadian program found that states tuition is paid for qualifying PhD students.
-2. **Requirement 2, no bachelor's degree.** No program page addresses an MSc without a completed bachelor's. Several pages word the PhD requirement as "a master's degree" (USask, SFU, Calgary, Queen's, Waterloo, Western). Several others word it as a bachelor's (Alberta Chemistry, Alberta Pharmacy, Utah Chemistry, Memorial). All need a written answer from the graduate coordinator.
+2. **Requirement 2, no bachelor's degree.** No program page addresses an MSc without a completed bachelor's. Several pages word the PhD requirement as "a master's degree" (USask, SFU, Calgary, Queen's, Waterloo). Several others word it as a bachelor's (Alberta Chemistry, Alberta Pharmacy, Utah Chemistry, Memorial). All need a written answer from the graduate coordinator.
 3. **Requirement 6, Russian citizenship.** No program page mentions nationality. Nothing found suggests a bar, but this was not verified anywhere.
 
 **Settled on November 30, 2026**
@@ -28,7 +28,7 @@ Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. This is 
 - IELTS test date. Several programs accept scores for 24 months only. The profile says "2026."
 - GPA. Toronto Chemistry asks for A-minus in the master's. McGill, Kansas, and Minnesota ask for 3.0. The profile says "above 3.0, probably above 3.5, to confirm."
 - Whether one letter writer is the MSc supervisor. Toronto, UVic, and Calgary ask for it.
-- Kentucky's deadline is December 15, 2026, and UConn's preferential date is December 14, 2026. Letters are due "about December 14." These two only work if the writers are on time or the programs take letters a few days late (not stated on either page).
+- Kentucky's deadline is December 15, 2026. Letters are due "about December 14." Kentucky only works if the writers are on time or it takes letters a few days late (not stated on its page).
 
 ## Canada
 

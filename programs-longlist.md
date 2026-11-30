@@ -1,6 +1,6 @@
 # PhD programs for fall 2027: long list
 
-Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 19 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
+Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 21 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
 
 ## How to read this
 
@@ -370,6 +370,8 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 - **[MIT, Computational and Systems Biology PhD](https://oge.mit.edu/programs/computational-and-systems-biology/).** Dropped. Deadline December 1, and the program is not chemistry-led.
 - **[Purdue, Chemistry PhD](https://www.chem.purdue.edu/admissions/application.html).** Dropped. The department FAQ asks for IELTS speaking 7, and his is 6.5. That FAQ is partly outdated, so ask chemoffice@purdue.edu if you want it reconsidered. The deadline is also tight: December 1, 2026, with complete applications by December 15 considered but not guaranteed. It could have been added to the MCMP application at no extra fee.
 - **[Purdue, Interdisciplinary Life Science PhD (PULSe)](https://purdue.edu/academics/ogsps/pulse/admissions/admission.html).** Dropped. Deadline December 1, and it is a life sciences program, though it has a Chemical Biology training group.
+- **[Minnesota, Chemistry PhD](https://cse.umn.edu/chem/application).** Dropped. Asks for IELTS speaking 7.0, and his is 6.5. The deadline is also December 1, 2026. Otherwise strong: full tuition, insurance, and a stipend of about $34,600 a year.
+- **[Minnesota, Pharmaceutics PhD](https://www.pharmacy.umn.edu/pharmaceutics/graduate-program/application-and-admissions).** Dropped. Asks for IELTS speaking 7 and writing 6.5, and the field is formulation and drug delivery.
 - **Montréal and Laval.** Not researched. Both teach primarily in French.
 
 ## Provisional sort

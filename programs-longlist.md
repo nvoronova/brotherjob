@@ -101,7 +101,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 - **Fee:** $135
 - **GRE:** Not stated on page
 - **English:** Minimum not on page
-- **Supervisor before admission:** Yes. Sup. and funding must be in place before acceptance
+- **Supervisor before admission:** Yes. Supervisor and funding must be in place before acceptance
 - **Funding:** Set by supervisor
 - **PIs to look at:** Carlos Velázquez-Martínez: medicinal chemistry, design and synthesis. Khaled Barakat: computational drug design
 

@@ -1,6 +1,6 @@
 # PhD programs for fall 2027: long list
 
-Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. This is the long list (26 programs kept, 8 dropped or parked) to filter down to 10 to 12. Every fact below was read on the program's or graduate school's own page on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
+Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. This is the long list (24 programs kept, 10 dropped or parked) to filter down to 10 to 12. Every fact below was read on the program's or graduate school's own page on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
 
 ## How to read this
 
@@ -16,12 +16,17 @@ Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. This is 
 2. **Requirement 2, no bachelor's degree.** No program page addresses an MSc without a completed bachelor's. Several pages word the PhD requirement as "a master's degree" (USask, SFU, Calgary, Queen's, Waterloo, Western). Several others word it as a bachelor's (Alberta Chemistry, Alberta Pharmacy, Utah Chemistry, Memorial). All need a written answer from the graduate coordinator.
 3. **Requirement 6, Russian citizenship.** No program page mentions nationality. Nothing found suggests a bar, but this was not verified anywhere.
 
+**Settled on November 30, 2026**
+
+- IELTS: listening 8.5, reading 8.5, writing 6.5, speaking 6.5, overall 7.5. Writing and speaking at 6.5 are the scores that limit him. Every band minimum published on a page read today was checked against them. Western (7 in each band) and UConn (speaking 7.0 or more for funding) fail and are dropped. Waterloo (writing 6.5, speaking 6.5) passes with no margin.
+- He has a non-Russian credit card for fees.
+
+**A new risk from the speaking score.** US first-year funding is often a teaching assistantship, and many US universities set their own speaking bar for international TAs. I did not check this bar for any US program. Ask each US program before paying its fee.
+
 **Open questions for Nadya and Ivan**
 
-- IELTS band scores. Western asks for 7 in each band. UConn asks for speaking 8.0 for funding, or 7.0 to 7.5 plus a teaching test on arrival. The profile gives only the overall 7.5.
 - IELTS test date. Several programs accept scores for 24 months only. The profile says "2026."
 - GPA. Toronto Chemistry asks for A-minus in the master's. McGill, Kansas, and Minnesota ask for 3.0. The profile says "above 3.0, probably above 3.5, to confirm."
-- Non-Russian credit card for fees (profile: to confirm).
 - Whether one letter writer is the MSc supervisor. Toronto, UVic, and Calgary ask for it.
 - Kentucky's deadline is December 15, 2026, and UConn's preferential date is December 14, 2026. Letters are due "about December 14." These two only work if the writers are on time or the programs take letters a few days late (not stated on either page).
 
@@ -42,7 +47,6 @@ Fees are in Canadian dollars. "Sup." means supervisor.
 | C9 | **Calgary, Chemistry PhD** | March 1 (no year on page). No extensions | 2 academic. Due within 15 days after the deadline | Not verified | Not required | Minimum not on page | Yes, before applying | Admitted thesis students are funded. They still pay tuition and fees. Amount not on page | Darren Derksen (on page, accepting inquiries): organic synthesis for natural product development. Tom Back, medicinal chemistry, is listed as unavailable |
 | C10 | **Simon Fraser, Chemistry PhD** | August 15 suggested for fall. Opens October 1 | 3 | $160 | Not stated on page | Minimum not on page | Yes. A position must be secured before applying | Set by supervisor. SFU states all PhD programs have guaranteed minimum funding. Amount not verified | Robert Britton: synthesis with pharma collaborations. Robert Young: medicinal chemistry, formerly Merck Frosst |
 | C11 | **Victoria, Chemistry PhD** | May 1 for September (no year on page) | 2. One from the MSc supervisor | Not verified | Not stated on page | Minimum not on page | No | Stipend for the first four years. Amount not verified | Jeremy Wulff: medicinal chemistry and synthesis. Fraser Hof: inhibitor design |
-| C12 | **Western, Chemistry PhD** | April 30 for fall (no year on page) | Number not stated | $185. Above the $160 line in the criteria | Not required | IELTS 7 in each band | No. A sup. must accept after the application is judged eligible | Not verified (funding page not reached) | Len Luyt: peptide and imaging-agent medicinal chemistry. Michael Kerr: total synthesis |
 | C13 | **Saskatchewan, Pharmacy PhD** | No deadline. Year-round | 3 | $145 | Not stated on page | Minimum not on page | Yes, before applying | Page says admission does not imply financial support. Tuition $5,637 a year, same for international students. Fails requirement 1 unless a PI confirms in writing | Ed Krol (on page): synthesis of biologically active natural product analogues |
 | C14 | **Memorial, Chemistry PhD** | February 1 for those who need a study permit. Page last updated 2021 | 2 | Not verified | Not stated on page | Minimum not on page | No | Notice of support normally comes with the admission letter. Amount not verified | Fit not established. No medicinal chemistry PI identified |
 
@@ -58,7 +62,6 @@ Fees are in US dollars. No supervisor is needed before admission at any of these
 | U4 | **Rutgers, Medicinal Chemistry PhD** | February 1 with financial support. May 1 without | 3. Timing not stated | $70 | Preferred, not required | Minimum not on page | Fellowship or assistantship considered for February 1 applicants. Later applicants get none | Jun Wang (program director per the 2024 handbook): antiviral medicinal chemistry. Longqin Hu: prodrug design |
 | U5 | **Kentucky, Pharmaceutical Sciences PhD** | December 15, 2026 | 3. No separate letter date | Not verified. Cannot be waived | Not mentioned | IELTS 7.0 | Stipend, fully paid tuition, and health insurance for all admitted students. Amount not on page | Track: Medicinal, Bioorganic and Computational Chemistry (on page). Chang-Guo Zhan: computational drug design. Thomas Prisinzano: synthesis-led medicinal chemistry |
 | U6 | **Purdue, Medicinal Chemistry and Molecular Pharmacology PhD** | Preferred December 2. Final January 1 (no year on page) | Not verified | Not verified | Not verified | Not verified | Not verified | Daniel Flaherty: anti-infective medicinal chemistry. Arun Ghosh: structure-based inhibitor design |
-| U7 | **UConn, Pharmaceutical Sciences PhD** | Preferential review December 14, 2026, all materials. Closes July 28, 2027 | At least 3 | Not verified | Not used | Funding needs IELTS speaking 8.0, or 7.0 to 7.5 plus a teaching test on arrival | Assistantships or fellowships. Amount not on page | Dennis Wright: antifolate inhibitors, including antifungal work. Kyle Hadden: medicinal chemistry |
 | U8 | **Utah, Chemistry PhD** | December 1 priority. Ongoing review until February 1 (no year on page) | 3. Late letters not addressed | $65. No international waiver | Not required | IELTS 7 | Amount not on page | Ryan Looper: synthesis of antibiotics. Jon Rainier: synthesis |
 | U9 | **Mississippi, Pharmaceutical Sciences PhD, Medicinal Chemistry** | February 1 for fall | Not verified | Not verified | Not required | Not verified | Handbook states the department is committed to supporting its graduate students. Amount not verified | David Colby: synthetic medicinal chemistry. Robert Doerksen: computational medicinal chemistry. Both named only in a 2015 handbook |
 | U10 | **Iowa, Pharmacy PhD, Drug Discovery and Experimental Therapeutics** | Priority February 1 in the last cycle. 2027 date not verified. Applied through BioMedCAS | Not verified | Not verified | Not verified | TOEFL, IELTS, or Duolingo accepted. Minimum not verified | Not verified | Robert Kerns: antibacterial medicinal chemistry. Zhendong Jin: synthesis |
@@ -67,6 +70,8 @@ Fees are in US dollars. No supervisor is needed before admission at any of these
 
 ## Dropped or parked
 
+- **C12 Western, Chemistry PhD.** Dropped. Asks for IELTS 7 in each band, and his writing and speaking are 6.5. The $185 fee was also above the $160 line.
+- **U7 UConn, Pharmaceutical Sciences PhD.** Dropped. Funding eligibility needs IELTS speaking 8.0, or 7.0 to 7.5 plus a teaching test on arrival. His speaking is 6.5.
 - **Toronto, Pharmaceutical Sciences PhD.** Dropped. International applicants with a degree from outside Canada and the US must score at the 50th percentile or better on the GRE General Test. The deadline is December 14, 2026.
 - **Toronto, Chemistry PhD.** Parked. The department page blocked automated reading. A search excerpt of it shows last cycle's international deadline as December 5, 2025, with letters required before the deadline. The fall 2027 date was not verified. The same pattern would fail requirement 3. It also asks for A-minus in the master's.
 - **UIC, Pharmaceutical Sciences PhD.** Dropped. The deadline is December 1, and the page does not say late letters are accepted.
@@ -87,10 +92,10 @@ This sort is my judgment, not a verified fact. "Safety" follows the criteria fil
 | Lottery | U2 Minnesota, U6 Purdue, C2 UBC Chemistry |
 | Target | C1 McGill, C3 UBC Pharmaceutical Sciences, C4 Alberta Chemistry, C6 Waterloo, U1 Kansas, U5 Kentucky, U4 Rutgers, U8 Utah Chemistry |
 | Safety, Canada, PI yes first | C5 Alberta Pharmacy, C9 Calgary, C10 Simon Fraser, C7 Queen's, C8 McMaster, C11 Victoria, C13 Saskatchewan |
-| Safety, US | U3 VCU, U9 Mississippi, U10 Iowa, U7 UConn |
-| Reserve | C12 Western, C14 Memorial, U11 Michigan State, U12 Kansas State |
+| Safety, US | U3 VCU, U9 Mississippi, U10 Iowa |
+| Reserve | C14 Memorial, U11 Michigan State, U12 Kansas State |
 
-**Fees.** Verified fees add up to CAD 930 for seven Canadian programs (C2, C4, C5, C8, C10, C12, C13) and USD 405 for five US programs (U1, U2, U3, U4, U8). The other fourteen fees are not verified. At these levels, 12 applications should land near the $1,200 budget, and the Canadian fees for C5, C9, C10, C7, and C13 are only paid after a PI says yes.
+**Fees.** Verified fees add up to CAD 745 for six Canadian programs (C2, C4, C5, C8, C10, C13) and USD 405 for five US programs (U1, U2, U3, U4, U8). The other thirteen fees are not verified. At these levels, 12 applications should land near the $1,200 budget, and the Canadian fees for C5, C9, C10, C7, and C13 are only paid after a PI says yes.
 
 ## Timeline
 
@@ -101,9 +106,7 @@ One action per line. Dates without a year on the program page are assumed to be 
 - [ ] Request letter from recommender 1.
 - [ ] Request letter from recommender 2.
 - [ ] Request letter from recommender 3.
-- [ ] Ask Ivan for his IELTS band scores.
 - [ ] Ask Ivan for his IELTS test date.
-- [ ] Ask Ivan whether he has a non-Russian credit card.
 
 **December 1 to 4, 2026: degree question (MSc, no bachelor's), one email each**
 
@@ -115,6 +118,16 @@ One action per line. Dates without a year on the program page are assumed to be 
 - [ ] Email Kansas Medicinal Chemistry graduate office.
 - [ ] Email Minnesota Medicinal Chemistry graduate office.
 - [ ] Email Kentucky Pharmaceutical Sciences graduate office. Ask also whether letters may arrive a few days after December 15.
+
+**December 1 to 4, 2026: international TA speaking bar, one email per US program**
+
+- [ ] Ask Kansas whether IELTS speaking 6.5 allows a teaching assistantship.
+- [ ] Ask Minnesota whether IELTS speaking 6.5 allows a teaching assistantship.
+- [ ] Ask Kentucky whether IELTS speaking 6.5 allows a teaching assistantship.
+- [ ] Ask Rutgers whether IELTS speaking 6.5 allows a teaching assistantship.
+- [ ] Ask Utah Chemistry whether IELTS speaking 6.5 allows a teaching assistantship.
+- [ ] Ask VCU whether IELTS speaking 6.5 allows a teaching assistantship.
+- [ ] Ask Purdue whether IELTS speaking 6.5 allows a teaching assistantship.
 
 **December 1 to 7, 2026: first PI emails (Canada), one each**
 
@@ -184,7 +197,7 @@ Each PI email asks two things: is there an opening for fall 2027, and will the o
 - [ ] Submit Queen's, if a PI has said yes.
 - [ ] Submit Victoria, if kept.
 
-**Spare for April:** Western (April 30) or Saskatchewan (no deadline), only with a PI's written funding confirmation.
+**Spare for April:** Saskatchewan (no deadline), only with a PI's written funding confirmation.
 
 ## Sources
 

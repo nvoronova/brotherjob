@@ -32,41 +32,294 @@ No open questions remain from the applicant side. The open items are the program
 
 ## Canada
 
-Each program name links to its admissions page. Fees are in Canadian dollars. "Sup." means supervisor.
+Fees are in Canadian dollars. Each program name links to its admissions page. Dates without a year come from pages that give no year. Full details for each program follow the table.
 
-| # | Program | Deadline, international, fall 2027 | Letters | Fee | GRE | English | Supervisor before admission | Funding | PIs to look at |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| C1 | **[McGill, Chemistry PhD](https://www.mcgill.ca/chemistry/node/16)** | January 15 (no year on page) | 2. Page says both are due by the deadline. Late letters not addressed | Not verified | Not stated on page | IELTS 7 | No. Students are not committed to a sup. before arriving | Not verified (funding page not reached) | Nicolas Moitessier: writes docking software and makes the compounds, the closest match to "design plus synthesis." Youla Tsantrizos: structure-based medicinal chemistry |
-| C2 | **[UBC, Chemistry PhD](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-chemistry)** | February 15, 2027. Top scholarships needed December 1, 2026 | 3. Referee deadline March 15, 2027 | $60 | Not required | IELTS 6.5, each band 6.0 | No commitment needed. Contact encouraged | Page states at least $40,000 a year for the first four years, and that tuition is paid for qualifying PhD students. "Qualifying" is not defined for international students | Glenn Sammis: synthetic methods. David Perrin: bioorganic and peptide chemistry |
-| C3 | **[UBC, Pharmaceutical Sciences PhD](https://pharmsci.ubc.ca/node/3787)** | January 15 (no year on page). Complete application required | Number not stated on program page. Late letters not addressed | Not verified | Not required | IELTS 7.0, each band 6.5 | Contact faculty and list up to three in the application | A minimum funding policy exists for full-time students. Amount not verified | Brent Page: design and synthesis of small-molecule inhibitors. Adam Frankel: enzyme inhibitor medicinal chemistry |
-| C4 | **[Alberta, Chemistry PhD](https://www.ualberta.ca/en/chemistry/graduate-program/how-to-apply/international-applicants.html)** | February 1 (no year on page). Rolling review from December 1 | 2. Must be received by the deadline | $135, reimbursed on arrival if admitted | Not required | IELTS 6.5, each band 6.0 | No | About $29,250 a year minimum, guaranteed five years. Tuition treatment not stated | Frederick West: synthesis of bioactive molecules. Dennis Hall: boron chemistry with medicinal uses |
-| C5 | **[Alberta, Pharmacy and Pharmaceutical Sciences PhD](https://ualberta.ca/pharmacy/programs/graduate/prospective-student/application-process)** | May 15 for September on the faculty page. June 1 on the university program page. The two pages disagree | 3. Timing not stated | $135 | Not stated on page | Minimum not on page | Yes. Sup. and funding must be in place before acceptance | Set by supervisor | Carlos Velázquez-Martínez: medicinal chemistry, design and synthesis. Khaled Barakat: computational drug design |
-| C6 | **[Waterloo, Chemistry PhD](https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/programs/chemistry-phd-waterloo)** | February 1 (no year on page) | 3 academic | Not verified | Not required | IELTS 7.0, writing 6.5, speaking 6.5 | Offer depends on an available advisor | Not on program page. A Waterloo page for another faculty gives a university minimum of $28,351 a year from May 2025 plus an international doctoral award. Not verified for Chemistry | Subha Kalyaanamoorthy: computational drug discovery. Praveen Nekkar Rao (School of Pharmacy): medicinal chemistry. Confirm he can supervise a Chemistry PhD |
-| C7 | **[Queen's, Chemistry PhD](https://www.chem.queensu.ca/node/524)** | No fixed date. Apply as early as possible | Number not stated | Not verified. Not waived | Not required | IELTS 7 overall | Yes, before an offer can be made | Minimum $30,652 for 2026-27, higher for international students, four years guaranteed. Tuition is paid from it | Avena Ross: synthesis of antibiotic natural products. P. Andrew Evans: synthesis |
-| C8 | **[McMaster, Chemical Biology PhD](https://chembio.mcmaster.ca/apply/how-to-apply/)** | February 1 for scholarships. Considered year-round | 2. Timing not stated | $110 | Not stated on page | IELTS 6.5 | Not required on page. Choosing a sup. is called the key step | About $31,000 for PhD. Page says the stipend is meant to cover tuition and living costs | Jakob Magolan: antibiotic medicinal chemistry. James McNulty: synthesis of antiviral compounds. The program title says chemical biology, so confirm the lab is chemistry-led |
-| C9 | **[Calgary, Chemistry PhD](https://grad.ucalgary.ca/future-students/explore-programs/chemistry-phd)** | March 1 (no year on page). No extensions | 2 academic. Due within 15 days after the deadline | Not verified | Not required | Minimum not on page | Yes, before applying | Admitted thesis students are funded. They still pay tuition and fees. Amount not on page | Darren Derksen (on page, accepting inquiries): organic synthesis for natural product development. Tom Back, medicinal chemistry, is listed as unavailable |
-| C10 | **[Simon Fraser, Chemistry PhD](https://www.sfu.ca/chemistry/graduate/prospective/programs/how-to-apply.html)** | August 15 suggested for fall. Opens October 1 | 3 | $160 | Not stated on page | Minimum not on page | Yes. A position must be secured before applying | Set by supervisor. SFU states all PhD programs have guaranteed minimum funding. Amount not verified | Robert Britton: synthesis with pharma collaborations. Robert Young: medicinal chemistry, formerly Merck Frosst |
-| C11 | **[Victoria, Chemistry PhD](https://www.uvic.ca/science/chemistry/graduate/prospective/)** | May 1 for September (no year on page) | 2. One from the MSc supervisor | Not verified | Not stated on page | Minimum not on page | No | Stipend for the first four years. Amount not verified | Jeremy Wulff: medicinal chemistry and synthesis. Fraser Hof: inhibitor design |
-| C13 | **[Saskatchewan, Pharmacy PhD](https://grad.usask.ca/programs/pharmacy.php)** | No deadline. Year-round | 3 | $145 | Not stated on page | Minimum not on page | Yes, before applying | Page says admission does not imply financial support. Tuition $5,637 a year, same for international students. Fails requirement 1 unless a PI confirms in writing | Ed Krol (on page): synthesis of biologically active natural product analogues |
-| C14 | **[Memorial, Chemistry PhD](https://www.mun.ca/chem/Future_Students/Future_Graduate_Students/Admission)** | February 1 for those who need a study permit. Page last updated 2021 | 2 | Not verified | Not stated on page | Minimum not on page | No | Notice of support normally comes with the admission letter. Amount not verified | Fit not established. No medicinal chemistry PI identified |
+| # | Program | Deadline | Fee (CAD) | Supervisor needed | Tier |
+| --- | --- | --- | --- | --- | --- |
+| C1 | **[McGill, Chemistry PhD](https://www.mcgill.ca/chemistry/node/16)** | January 15 | not verified | No | Target |
+| C2 | **[UBC, Chemistry PhD](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-chemistry)** | February 15, 2027 | 60 | No | Lottery |
+| C3 | **[UBC, Pharmaceutical Sciences PhD](https://pharmsci.ubc.ca/node/3787)** | January 15 | not verified | No (list up to 3 names) | Target |
+| C4 | **[Alberta, Chemistry PhD](https://www.ualberta.ca/en/chemistry/graduate-program/how-to-apply/international-applicants.html)** | February 1 | 135 | No | Target |
+| C5 | **[Alberta, Pharmacy and Pharmaceutical Sciences PhD](https://ualberta.ca/pharmacy/programs/graduate/prospective-student/application-process)** | May 15 or June 1 (pages disagree) | 135 | Before an offer | Safety |
+| C6 | **[Waterloo, Chemistry PhD](https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/programs/chemistry-phd-waterloo)** | February 1 | not verified | Before an offer | Target |
+| C7 | **[Queen's, Chemistry PhD](https://www.chem.queensu.ca/node/524)** | No fixed date | not verified | Before an offer | Safety |
+| C8 | **[McMaster, Chemical Biology PhD](https://chembio.mcmaster.ca/apply/how-to-apply/)** | February 1, then year-round | 110 | No | Safety |
+| C9 | **[Calgary, Chemistry PhD](https://grad.ucalgary.ca/future-students/explore-programs/chemistry-phd)** | March 1 | not verified | Before applying | Safety |
+| C10 | **[Simon Fraser, Chemistry PhD](https://www.sfu.ca/chemistry/graduate/prospective/programs/how-to-apply.html)** | August 15 (suggested) | 160 | Before applying | Safety |
+| C11 | **[Victoria, Chemistry PhD](https://www.uvic.ca/science/chemistry/graduate/prospective/)** | May 1 | not verified | No | Safety |
+| C13 | **[Saskatchewan, Pharmacy PhD](https://grad.usask.ca/programs/pharmacy.php)** | None, year-round | 145 | Before applying | Safety |
+| C14 | **[Memorial, Chemistry PhD](https://www.mun.ca/chem/Future_Students/Future_Graduate_Students/Admission)** | February 1 | not verified | No | Reserve |
+
+### C1. [McGill, Chemistry PhD](https://www.mcgill.ca/chemistry/node/16)
+
+- **Deadline:** January 15 (no year on page)
+- **Letters:** 2. Page says both are due by the deadline. Late letters not addressed
+- **Fee:** Not verified
+- **GRE:** Not stated on page
+- **English:** IELTS 7
+- **Supervisor before admission:** No. Students are not committed to a supervisor before arriving
+- **Funding:** Not verified (funding page not reached)
+- **PIs to look at:** Nicolas Moitessier: writes docking software and makes the compounds, the closest match to "design plus synthesis." Youla Tsantrizos: structure-based medicinal chemistry
+
+### C2. [UBC, Chemistry PhD](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-chemistry)
+
+- **Deadline:** February 15, 2027. Top scholarships needed December 1, 2026
+- **Letters:** 3. Referee deadline March 15, 2027
+- **Fee:** $60
+- **GRE:** Not required
+- **English:** IELTS 6.5, each band 6.0
+- **Supervisor before admission:** No commitment needed. Contact encouraged
+- **Funding:** Page states at least $40,000 a year for the first four years, and that tuition is paid for qualifying PhD students. "Qualifying" is not defined for international students
+- **PIs to look at:** Glenn Sammis: synthetic methods. David Perrin: bioorganic and peptide chemistry
+
+### C3. [UBC, Pharmaceutical Sciences PhD](https://pharmsci.ubc.ca/node/3787)
+
+- **Deadline:** January 15 (no year on page). Complete application required
+- **Letters:** Number not stated on program page. Late letters not addressed
+- **Fee:** Not verified
+- **GRE:** Not required
+- **English:** IELTS 7.0, each band 6.5
+- **Supervisor before admission:** Contact faculty and list up to three in the application
+- **Funding:** A minimum funding policy exists for full-time students. Amount not verified
+- **PIs to look at:** Brent Page: design and synthesis of small-molecule inhibitors. Adam Frankel: enzyme inhibitor medicinal chemistry
+
+### C4. [Alberta, Chemistry PhD](https://www.ualberta.ca/en/chemistry/graduate-program/how-to-apply/international-applicants.html)
+
+- **Deadline:** February 1 (no year on page). Rolling review from December 1
+- **Letters:** 2. Must be received by the deadline
+- **Fee:** $135, reimbursed on arrival if admitted
+- **GRE:** Not required
+- **English:** IELTS 6.5, each band 6.0
+- **Supervisor before admission:** No
+- **Funding:** About $29,250 a year minimum, guaranteed five years. Tuition treatment not stated
+- **PIs to look at:** Frederick West: synthesis of bioactive molecules. Dennis Hall: boron chemistry with medicinal uses
+
+### C5. [Alberta, Pharmacy and Pharmaceutical Sciences PhD](https://ualberta.ca/pharmacy/programs/graduate/prospective-student/application-process)
+
+- **Deadline:** May 15 for September on the faculty page. June 1 on the university program page. The two pages disagree
+- **Letters:** 3. Timing not stated
+- **Fee:** $135
+- **GRE:** Not stated on page
+- **English:** Minimum not on page
+- **Supervisor before admission:** Yes. Sup. and funding must be in place before acceptance
+- **Funding:** Set by supervisor
+- **PIs to look at:** Carlos Velázquez-Martínez: medicinal chemistry, design and synthesis. Khaled Barakat: computational drug design
+
+### C6. [Waterloo, Chemistry PhD](https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/programs/chemistry-phd-waterloo)
+
+- **Deadline:** February 1 (no year on page)
+- **Letters:** 3 academic
+- **Fee:** Not verified
+- **GRE:** Not required
+- **English:** IELTS 7.0, writing 6.5, speaking 6.5
+- **Supervisor before admission:** Offer depends on an available advisor
+- **Funding:** Not on program page. A Waterloo page for another faculty gives a university minimum of $28,351 a year from May 2025 plus an international doctoral award. Not verified for Chemistry
+- **PIs to look at:** Subha Kalyaanamoorthy: computational drug discovery. Praveen Nekkar Rao (School of Pharmacy): medicinal chemistry. Confirm he can supervise a Chemistry PhD
+
+### C7. [Queen's, Chemistry PhD](https://www.chem.queensu.ca/node/524)
+
+- **Deadline:** No fixed date. Apply as early as possible
+- **Letters:** Number not stated
+- **Fee:** Not verified. Not waived
+- **GRE:** Not required
+- **English:** IELTS 7 overall
+- **Supervisor before admission:** Yes, before an offer can be made
+- **Funding:** Minimum $30,652 for 2026-27, higher for international students, four years guaranteed. Tuition is paid from it
+- **PIs to look at:** Avena Ross: synthesis of antibiotic natural products. P. Andrew Evans: synthesis
+
+### C8. [McMaster, Chemical Biology PhD](https://chembio.mcmaster.ca/apply/how-to-apply/)
+
+- **Deadline:** February 1 for scholarships. Considered year-round
+- **Letters:** 2. Timing not stated
+- **Fee:** $110
+- **GRE:** Not stated on page
+- **English:** IELTS 6.5
+- **Supervisor before admission:** Not required on page. Choosing a supervisor is called the key step
+- **Funding:** About $31,000 for PhD. Page says the stipend is meant to cover tuition and living costs
+- **PIs to look at:** Jakob Magolan: antibiotic medicinal chemistry. James McNulty: synthesis of antiviral compounds. The program title says chemical biology, so confirm the lab is chemistry-led
+
+### C9. [Calgary, Chemistry PhD](https://grad.ucalgary.ca/future-students/explore-programs/chemistry-phd)
+
+- **Deadline:** March 1 (no year on page). No extensions
+- **Letters:** 2 academic. Due within 15 days after the deadline
+- **Fee:** Not verified
+- **GRE:** Not required
+- **English:** Minimum not on page
+- **Supervisor before admission:** Yes, before applying
+- **Funding:** Admitted thesis students are funded. They still pay tuition and fees. Amount not on page
+- **PIs to look at:** Darren Derksen (on page, accepting inquiries): organic synthesis for natural product development. Tom Back, medicinal chemistry, is listed as unavailable
+
+### C10. [Simon Fraser, Chemistry PhD](https://www.sfu.ca/chemistry/graduate/prospective/programs/how-to-apply.html)
+
+- **Deadline:** August 15 suggested for fall. Opens October 1
+- **Letters:** 3
+- **Fee:** $160
+- **GRE:** Not stated on page
+- **English:** Minimum not on page
+- **Supervisor before admission:** Yes. A position must be secured before applying
+- **Funding:** Set by supervisor. SFU states all PhD programs have guaranteed minimum funding. Amount not verified
+- **PIs to look at:** Robert Britton: synthesis with pharma collaborations. Robert Young: medicinal chemistry, formerly Merck Frosst
+
+### C11. [Victoria, Chemistry PhD](https://www.uvic.ca/science/chemistry/graduate/prospective/)
+
+- **Deadline:** May 1 for September (no year on page)
+- **Letters:** 2. One from the MSc supervisor
+- **Fee:** Not verified
+- **GRE:** Not stated on page
+- **English:** Minimum not on page
+- **Supervisor before admission:** No
+- **Funding:** Stipend for the first four years. Amount not verified
+- **PIs to look at:** Jeremy Wulff: medicinal chemistry and synthesis. Fraser Hof: inhibitor design
+
+### C13. [Saskatchewan, Pharmacy PhD](https://grad.usask.ca/programs/pharmacy.php)
+
+- **Deadline:** No deadline. Year-round
+- **Letters:** 3
+- **Fee:** $145
+- **GRE:** Not stated on page
+- **English:** Minimum not on page
+- **Supervisor before admission:** Yes, before applying
+- **Funding:** Page says admission does not imply financial support. Tuition $5,637 a year, same for international students. Fails requirement 1 unless a PI confirms in writing
+- **PIs to look at:** Ed Krol (on page): synthesis of biologically active natural product analogues
+
+### C14. [Memorial, Chemistry PhD](https://www.mun.ca/chem/Future_Students/Future_Graduate_Students/Admission)
+
+- **Deadline:** February 1 for those who need a study permit. Page last updated 2021
+- **Letters:** 2
+- **Fee:** Not verified
+- **GRE:** Not stated on page
+- **English:** Minimum not on page
+- **Supervisor before admission:** No
+- **Funding:** Notice of support normally comes with the admission letter. Amount not verified
+- **PIs to look at:** Fit not established. No medicinal chemistry PI identified
 
 ## United States
 
-Each program name links to its admissions page. Fees are in US dollars. No supervisor is needed before admission at any of these. All state that admitted PhD students are supported, except where noted.
+Fees are in US dollars. Each program name links to its admissions page. No supervisor is needed before admission at any of these. All state that admitted PhD students are supported, except where noted.
 
-| # | Program | Deadline, fall 2027 | Letters | Fee | GRE | English | Funding | PIs to look at |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| U1 | **[Kansas, Medicinal Chemistry PhD](https://medchem.ku.edu/apply)** | February 1. Applications in by December 15 are prioritized (no year on page) | 3. Timing not stated | $100 | Recommended, not required | Minimum not on page | Not on page | Shyam Sathyamoorthi: synthetic methods. Michael Wolfe: enzyme inhibitor design |
-| U2 | **[Minnesota, Medicinal Chemistry PhD](https://www.pharmacy.umn.edu/medicinal-chemistry/phd-graduate-program/admissions)** | January 3 (no year on page) | 3, by the deadline | $95. Cannot be waived | Not required | No strict minimum. Competitive applicants have IELTS 7.0 or higher | Assistantship or fellowship with tuition waiver and health cover, five years. Amount not on page | Courtney Aldrich: anti-infective medicinal chemistry. Gunda Georg: synthesis-led medicinal chemistry |
-| U3 | **[VCU, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharmacy.vcu.edu/programs/pharmaceutical-sciences/phd/medicinal-chemistry/)** | February 1 for funding consideration. May 1 final. Rolling decisions | 3 | $75 | Optional | Minimum not on page | Assistantships listed. Amount not on page | Shijun Zhang (on page, program director): design and synthesis. Glen Kellogg: molecular modeling |
-| U4 | **[Rutgers, Medicinal Chemistry PhD](https://pharmacy.rutgers.edu/programs/graduate-program-in-medicinal-chemistry/med-chem-apply/)** | February 1 with financial support. May 1 without | 3. Timing not stated | $70 | Preferred, not required | Minimum not on page | Fellowship or assistantship considered for February 1 applicants. Later applicants get none | Jun Wang (program director per the 2024 handbook): antiviral medicinal chemistry. Longqin Hu: prodrug design |
-| U5 | **[Kentucky, Pharmaceutical Sciences PhD](https://pharmacy.uky.edu/apply/phd-program/phd-how-apply)** | December 15, 2026 | 3. No separate letter date | Not verified. Cannot be waived | Not mentioned | IELTS 7.0 | Stipend, fully paid tuition, and health insurance for all admitted students. Amount not on page | Track: Medicinal, Bioorganic and Computational Chemistry (on page). Chang-Guo Zhan: computational drug design. Thomas Prisinzano: synthesis-led medicinal chemistry |
-| U6 | **[Purdue, Medicinal Chemistry and Molecular Pharmacology PhD](https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/medicinal-chemistry-and-molecular-pharmacology)** | Preferred December 2. Final January 1 (no year on page) | Not verified | Not verified | Not verified | Not verified | Not verified | Daniel Flaherty: anti-infective medicinal chemistry. Arun Ghosh: structure-based inhibitor design |
-| U8 | **[Utah, Chemistry PhD](https://www.chemistry.utah.edu/application-information/)** | December 1 priority. Ongoing review until February 1 (no year on page) | 3. Late letters not addressed | $65. No international waiver | Not required | IELTS 7 | Amount not on page | Ryan Looper: synthesis of antibiotics. Jon Rainier: synthesis |
-| U9 | **[Mississippi, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharm.olemiss.edu/bms/?p=26)** | February 1 for fall | Not verified | Not verified | Not required | Not verified | Handbook states the department is committed to supporting its graduate students. Amount not verified | David Colby: synthetic medicinal chemistry. Robert Doerksen: computational medicinal chemistry. Both named only in a 2015 handbook |
-| U10 | **[Iowa, Pharmacy PhD, Drug Discovery and Experimental Therapeutics](https://grad.admissions.uiowa.edu/node/1196)** | Priority February 1 in the last cycle. 2027 date not verified. Applied through BioMedCAS | Not verified | Not verified | Not verified | TOEFL, IELTS, or Duolingo accepted. Minimum not verified | Not verified | Robert Kerns: antibacterial medicinal chemistry. Zhendong Jin: synthesis |
-| U11 | **[Michigan State, Chemistry PhD](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply)** | December 1, 2026. Later applications reviewed as space and funding permit | At least 3. Files are not reviewed until complete | Not verified. No waivers | Optional | Minimum not on page | Not on page | Babak Borhan: synthesis. Fit to drug design is weak. Reserve only |
-| U12 | **[Kansas State, Chemistry PhD](https://www.k-state.edu/chem/student-success/graduate_students/admissions)** | Window October 1 to February 8 | Not verified | Not verified | Not required | Not verified | Students are supported as teaching or research assistants | Fit not established. Reserve only |
+| # | Program | Deadline | Fee (USD) | Tier |
+| --- | --- | --- | --- | --- |
+| U1 | **[Kansas, Medicinal Chemistry PhD](https://medchem.ku.edu/apply)** | February 1 (priority December 15) | 100 | Target |
+| U2 | **[Minnesota, Medicinal Chemistry PhD](https://www.pharmacy.umn.edu/medicinal-chemistry/phd-graduate-program/admissions)** | January 3 | 95 | Lottery |
+| U3 | **[VCU, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharmacy.vcu.edu/programs/pharmaceutical-sciences/phd/medicinal-chemistry/)** | February 1 (final May 1) | 75 | Safety |
+| U4 | **[Rutgers, Medicinal Chemistry PhD](https://pharmacy.rutgers.edu/programs/graduate-program-in-medicinal-chemistry/med-chem-apply/)** | February 1 | 70 | Target |
+| U5 | **[Kentucky, Pharmaceutical Sciences PhD](https://pharmacy.uky.edu/apply/phd-program/phd-how-apply)** | December 15, 2026 | not verified | Target |
+| U6 | **[Purdue, Medicinal Chemistry and Molecular Pharmacology PhD](https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/medicinal-chemistry-and-molecular-pharmacology)** | January 1 (preferred December 2) | not verified | Lottery |
+| U8 | **[Utah, Chemistry PhD](https://www.chemistry.utah.edu/application-information/)** | February 1 (priority December 1) | 65 | Target |
+| U9 | **[Mississippi, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharm.olemiss.edu/bms/?p=26)** | February 1 | not verified | Safety |
+| U10 | **[Iowa, Pharmacy PhD, Drug Discovery and Experimental Therapeutics](https://grad.admissions.uiowa.edu/node/1196)** | Not verified | not verified | Safety |
+| U11 | **[Michigan State, Chemistry PhD](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply)** | December 1, 2026, later if space | not verified | Reserve |
+| U12 | **[Kansas State, Chemistry PhD](https://www.k-state.edu/chem/student-success/graduate_students/admissions)** | February 8 | not verified | Reserve |
+
+### U1. [Kansas, Medicinal Chemistry PhD](https://medchem.ku.edu/apply)
+
+- **Deadline:** February 1. Applications in by December 15 are prioritized (no year on page)
+- **Letters:** 3. Timing not stated
+- **Fee:** $100
+- **GRE:** Recommended, not required
+- **English:** Minimum not on page
+- **Funding:** Not on page
+- **PIs to look at:** Shyam Sathyamoorthi: synthetic methods. Michael Wolfe: enzyme inhibitor design
+
+### U2. [Minnesota, Medicinal Chemistry PhD](https://www.pharmacy.umn.edu/medicinal-chemistry/phd-graduate-program/admissions)
+
+- **Deadline:** January 3 (no year on page)
+- **Letters:** 3, by the deadline
+- **Fee:** $95. Cannot be waived
+- **GRE:** Not required
+- **English:** No strict minimum. Competitive applicants have IELTS 7.0 or higher
+- **Funding:** Assistantship or fellowship with tuition waiver and health cover, five years. Amount not on page
+- **PIs to look at:** Courtney Aldrich: anti-infective medicinal chemistry. Gunda Georg: synthesis-led medicinal chemistry
+
+### U3. [VCU, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharmacy.vcu.edu/programs/pharmaceutical-sciences/phd/medicinal-chemistry/)
+
+- **Deadline:** February 1 for funding consideration. May 1 final. Rolling decisions
+- **Letters:** 3
+- **Fee:** $75
+- **GRE:** Optional
+- **English:** Minimum not on page
+- **Funding:** Assistantships listed. Amount not on page
+- **PIs to look at:** Shijun Zhang (on page, program director): design and synthesis. Glen Kellogg: molecular modeling
+
+### U4. [Rutgers, Medicinal Chemistry PhD](https://pharmacy.rutgers.edu/programs/graduate-program-in-medicinal-chemistry/med-chem-apply/)
+
+- **Deadline:** February 1 with financial support. May 1 without
+- **Letters:** 3. Timing not stated
+- **Fee:** $70
+- **GRE:** Preferred, not required
+- **English:** Minimum not on page
+- **Funding:** Fellowship or assistantship considered for February 1 applicants. Later applicants get none
+- **PIs to look at:** Jun Wang (program director per the 2024 handbook): antiviral medicinal chemistry. Longqin Hu: prodrug design
+
+### U5. [Kentucky, Pharmaceutical Sciences PhD](https://pharmacy.uky.edu/apply/phd-program/phd-how-apply)
+
+- **Deadline:** December 15, 2026
+- **Letters:** 3. No separate letter date
+- **Fee:** Not verified. Cannot be waived
+- **GRE:** Not mentioned
+- **English:** IELTS 7.0
+- **Funding:** Stipend, fully paid tuition, and health insurance for all admitted students. Amount not on page
+- **PIs to look at:** Track: Medicinal, Bioorganic and Computational Chemistry (on page). Chang-Guo Zhan: computational drug design. Thomas Prisinzano: synthesis-led medicinal chemistry
+
+### U6. [Purdue, Medicinal Chemistry and Molecular Pharmacology PhD](https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/medicinal-chemistry-and-molecular-pharmacology)
+
+- **Deadline:** Preferred December 2. Final January 1 (no year on page)
+- **Letters:** Not verified
+- **Fee:** Not verified
+- **GRE:** Not verified
+- **English:** Not verified
+- **Funding:** Not verified
+- **PIs to look at:** Daniel Flaherty: anti-infective medicinal chemistry. Arun Ghosh: structure-based inhibitor design
+
+### U8. [Utah, Chemistry PhD](https://www.chemistry.utah.edu/application-information/)
+
+- **Deadline:** December 1 priority. Ongoing review until February 1 (no year on page)
+- **Letters:** 3. Late letters not addressed
+- **Fee:** $65. No international waiver
+- **GRE:** Not required
+- **English:** IELTS 7
+- **Funding:** Amount not on page
+- **PIs to look at:** Ryan Looper: synthesis of antibiotics. Jon Rainier: synthesis
+
+### U9. [Mississippi, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharm.olemiss.edu/bms/?p=26)
+
+- **Deadline:** February 1 for fall
+- **Letters:** Not verified
+- **Fee:** Not verified
+- **GRE:** Not required
+- **English:** Not verified
+- **Funding:** Handbook states the department is committed to supporting its graduate students. Amount not verified
+- **PIs to look at:** David Colby: synthetic medicinal chemistry. Robert Doerksen: computational medicinal chemistry. Both named only in a 2015 handbook
+
+### U10. [Iowa, Pharmacy PhD, Drug Discovery and Experimental Therapeutics](https://grad.admissions.uiowa.edu/node/1196)
+
+- **Deadline:** Priority February 1 in the last cycle. 2027 date not verified. Applied through BioMedCAS
+- **Letters:** Not verified
+- **Fee:** Not verified
+- **GRE:** Not verified
+- **English:** TOEFL, IELTS, or Duolingo accepted. Minimum not verified
+- **Funding:** Not verified
+- **PIs to look at:** Robert Kerns: antibacterial medicinal chemistry. Zhendong Jin: synthesis
+
+### U11. [Michigan State, Chemistry PhD](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply)
+
+- **Deadline:** December 1, 2026. Later applications reviewed as space and funding permit
+- **Letters:** At least 3. Files are not reviewed until complete
+- **Fee:** Not verified. No waivers
+- **GRE:** Optional
+- **English:** Minimum not on page
+- **Funding:** Not on page
+- **PIs to look at:** Babak Borhan: synthesis. Fit to drug design is weak. Reserve only
+
+### U12. [Kansas State, Chemistry PhD](https://www.k-state.edu/chem/student-success/graduate_students/admissions)
+
+- **Deadline:** Window October 1 to February 8
+- **Letters:** Not verified
+- **Fee:** Not verified
+- **GRE:** Not required
+- **English:** Not verified
+- **Funding:** Students are supported as teaching or research assistants
+- **PIs to look at:** Fit not established. Reserve only
 
 ## Dropped or parked
 
@@ -85,15 +338,7 @@ Not reached in this pass, worth a look if the list needs more: Manitoba, Dalhous
 
 ## Provisional sort
 
-This sort is my judgment, not a verified fact. "Safety" follows the criteria file: three papers from an MSc put him near the top of the pool.
-
-| Tier | Programs |
-| --- | --- |
-| Lottery | U2 Minnesota, U6 Purdue, C2 UBC Chemistry |
-| Target | C1 McGill, C3 UBC Pharmaceutical Sciences, C4 Alberta Chemistry, C6 Waterloo, U1 Kansas, U5 Kentucky, U4 Rutgers, U8 Utah Chemistry |
-| Safety, Canada, PI yes first | C5 Alberta Pharmacy, C9 Calgary, C10 Simon Fraser, C7 Queen's, C8 McMaster, C11 Victoria, C13 Saskatchewan |
-| Safety, US | U3 VCU, U9 Mississippi, U10 Iowa |
-| Reserve | C14 Memorial, U11 Michigan State, U12 Kansas State |
+The Tier column in the two overview tables is my judgment, not a verified fact. "Safety" follows the criteria file: three papers from an MSc put him near the top of the pool. Canadian safeties are applied to only after a PI says yes.
 
 **Fees.** Verified fees add up to CAD 745 for six Canadian programs (C2, C4, C5, C8, C10, C13) and USD 405 for five US programs (U1, U2, U3, U4, U8). The other thirteen fees are not verified. At these levels, 12 applications should land near the $1,200 budget, and the Canadian fees for C5, C9, C10, C7, and C13 are only paid after a PI says yes.
 

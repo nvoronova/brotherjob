@@ -52,6 +52,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C1. [McGill, Chemistry PhD](https://www.mcgill.ca/chemistry/node/16)
 
+- **Tier:** Target
 - **Deadline:** January 15 (no year on page)
 - **Letters:** 2. Page says both are due by the deadline. Late letters not addressed
 - **Fee:** Not verified
@@ -63,6 +64,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C2. [UBC, Chemistry PhD](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-chemistry)
 
+- **Tier:** Lottery
 - **Deadline:** February 15, 2027. Top scholarships needed December 1, 2026
 - **Letters:** 3. Referee deadline March 15, 2027
 - **Fee:** $60
@@ -74,6 +76,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C3. [UBC, Pharmaceutical Sciences PhD](https://pharmsci.ubc.ca/node/3787)
 
+- **Tier:** Target
 - **Deadline:** January 15 (no year on page). Complete application required
 - **Letters:** Number not stated on program page. Late letters not addressed
 - **Fee:** Not verified
@@ -85,6 +88,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C4. [Alberta, Chemistry PhD](https://www.ualberta.ca/en/chemistry/graduate-program/how-to-apply/international-applicants.html)
 
+- **Tier:** Target
 - **Deadline:** February 1 (no year on page). Rolling review from December 1
 - **Letters:** 2. Must be received by the deadline
 - **Fee:** $135, reimbursed on arrival if admitted
@@ -96,6 +100,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C5. [Alberta, Pharmacy and Pharmaceutical Sciences PhD](https://ualberta.ca/pharmacy/programs/graduate/prospective-student/application-process)
 
+- **Tier:** Safety
 - **Deadline:** May 15 for September on the faculty page. June 1 on the university program page. The two pages disagree
 - **Letters:** 3. Timing not stated
 - **Fee:** $135
@@ -107,6 +112,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C6. [Waterloo, Chemistry PhD](https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/programs/chemistry-phd-waterloo)
 
+- **Tier:** Target
 - **Deadline:** February 1 (no year on page)
 - **Letters:** 3 academic
 - **Fee:** Not verified
@@ -118,6 +124,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C7. [Queen's, Chemistry PhD](https://www.chem.queensu.ca/node/524)
 
+- **Tier:** Safety
 - **Deadline:** No fixed date. Apply as early as possible
 - **Letters:** Number not stated
 - **Fee:** Not verified. Not waived
@@ -129,6 +136,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C8. [McMaster, Chemical Biology PhD](https://chembio.mcmaster.ca/apply/how-to-apply/)
 
+- **Tier:** Safety
 - **Deadline:** February 1 for scholarships. Considered year-round
 - **Letters:** 2. Timing not stated
 - **Fee:** $110
@@ -140,6 +148,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C9. [Calgary, Chemistry PhD](https://grad.ucalgary.ca/future-students/explore-programs/chemistry-phd)
 
+- **Tier:** Safety
 - **Deadline:** March 1 (no year on page). No extensions
 - **Letters:** 2 academic. Due within 15 days after the deadline
 - **Fee:** Not verified
@@ -151,6 +160,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C10. [Simon Fraser, Chemistry PhD](https://www.sfu.ca/chemistry/graduate/prospective/programs/how-to-apply.html)
 
+- **Tier:** Safety
 - **Deadline:** August 15 suggested for fall. Opens October 1
 - **Letters:** 3
 - **Fee:** $160
@@ -162,6 +172,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C11. [Victoria, Chemistry PhD](https://www.uvic.ca/science/chemistry/graduate/prospective/)
 
+- **Tier:** Safety
 - **Deadline:** May 1 for September (no year on page)
 - **Letters:** 2. One from the MSc supervisor
 - **Fee:** Not verified
@@ -173,6 +184,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C13. [Saskatchewan, Pharmacy PhD](https://grad.usask.ca/programs/pharmacy.php)
 
+- **Tier:** Safety
 - **Deadline:** No deadline. Year-round
 - **Letters:** 3
 - **Fee:** $145
@@ -184,6 +196,7 @@ Fees are in Canadian dollars. Each program name links to its admissions page. Da
 
 ### C14. [Memorial, Chemistry PhD](https://www.mun.ca/chem/Future_Students/Future_Graduate_Students/Admission)
 
+- **Tier:** Reserve
 - **Deadline:** February 1 for those who need a study permit. Page last updated 2021
 - **Letters:** 2
 - **Fee:** Not verified
@@ -213,6 +226,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U1. [Kansas, Medicinal Chemistry PhD](https://medchem.ku.edu/apply)
 
+- **Tier:** Target
 - **Deadline:** February 1. Applications in by December 15 are prioritized (no year on page)
 - **Letters:** 3. Timing not stated
 - **Fee:** $100
@@ -223,6 +237,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U2. [Minnesota, Medicinal Chemistry PhD](https://www.pharmacy.umn.edu/medicinal-chemistry/phd-graduate-program/admissions)
 
+- **Tier:** Lottery
 - **Deadline:** January 3 (no year on page)
 - **Letters:** 3, by the deadline
 - **Fee:** $95. Cannot be waived
@@ -233,6 +248,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U3. [VCU, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharmacy.vcu.edu/programs/pharmaceutical-sciences/phd/medicinal-chemistry/)
 
+- **Tier:** Safety
 - **Deadline:** February 1 for funding consideration. May 1 final. Rolling decisions
 - **Letters:** 3
 - **Fee:** $75
@@ -243,6 +259,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U4. [Rutgers, Medicinal Chemistry PhD](https://pharmacy.rutgers.edu/programs/graduate-program-in-medicinal-chemistry/med-chem-apply/)
 
+- **Tier:** Target
 - **Deadline:** February 1 with financial support. May 1 without
 - **Letters:** 3. Timing not stated
 - **Fee:** $70
@@ -253,6 +270,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U5. [Kentucky, Pharmaceutical Sciences PhD](https://pharmacy.uky.edu/apply/phd-program/phd-how-apply)
 
+- **Tier:** Target
 - **Deadline:** December 15, 2026
 - **Letters:** 3. No separate letter date
 - **Fee:** Not verified. Cannot be waived
@@ -263,6 +281,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U6. [Purdue, Medicinal Chemistry and Molecular Pharmacology PhD](https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/medicinal-chemistry-and-molecular-pharmacology)
 
+- **Tier:** Lottery
 - **Deadline:** Preferred December 2. Final January 1 (no year on page)
 - **Letters:** Not verified
 - **Fee:** Not verified
@@ -273,6 +292,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U8. [Utah, Chemistry PhD](https://www.chemistry.utah.edu/application-information/)
 
+- **Tier:** Target
 - **Deadline:** December 1 priority. Ongoing review until February 1 (no year on page)
 - **Letters:** 3. Late letters not addressed
 - **Fee:** $65. No international waiver
@@ -283,6 +303,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U9. [Mississippi, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharm.olemiss.edu/bms/?p=26)
 
+- **Tier:** Safety
 - **Deadline:** February 1 for fall
 - **Letters:** Not verified
 - **Fee:** Not verified
@@ -293,6 +314,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U10. [Iowa, Pharmacy PhD, Drug Discovery and Experimental Therapeutics](https://grad.admissions.uiowa.edu/node/1196)
 
+- **Tier:** Safety
 - **Deadline:** Priority February 1 in the last cycle. 2027 date not verified. Applied through BioMedCAS
 - **Letters:** Not verified
 - **Fee:** Not verified
@@ -303,6 +325,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U11. [Michigan State, Chemistry PhD](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply)
 
+- **Tier:** Reserve
 - **Deadline:** December 1, 2026. Later applications reviewed as space and funding permit
 - **Letters:** At least 3. Files are not reviewed until complete
 - **Fee:** Not verified. No waivers
@@ -313,6 +336,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 ### U12. [Kansas State, Chemistry PhD](https://www.k-state.edu/chem/student-success/graduate_students/admissions)
 
+- **Tier:** Reserve
 - **Deadline:** Window October 1 to February 8
 - **Letters:** Not verified
 - **Fee:** Not verified

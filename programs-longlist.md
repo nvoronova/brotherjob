@@ -1,6 +1,6 @@
 # PhD programs for fall 2027: long list
 
-Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (22 programs kept, 28 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
+Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (23 programs kept, 39 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
 
 ## How to read this
 
@@ -219,6 +219,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 | U10 | **[Iowa, Pharmacy PhD, Drug Discovery and Experimental Therapeutics](https://grad.admissions.uiowa.edu/node/1196)** | February 1 priority (last cycle) | not verified | Safety |
 | U11 | **[Michigan State, Chemistry PhD](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply)** | December 1, 2026, later if space | 75 | Reserve |
 | U13 | **[Iowa, Chemistry PhD](https://chem.uiowa.edu/graduate/admissions)** | January 1 | 100 | Target |
+| U14 | **[UC San Diego, Chemistry and Biochemistry PhD](https://chemistry.ucsd.edu/graduate-program/doctoral-program/admissions)** | December 16, 2026 | 155 | Lottery |
 
 ### U1. [Kansas, Medicinal Chemistry PhD](https://medchem.ku.edu/apply)
 
@@ -365,6 +366,20 @@ Fees are in US dollars. Each program name links to its admissions page. No super
     - Dave Martin (verified): natural product synthesis with mechanism-of-action studies on neuroprotective compounds.
     - Robert Kerns (verified) also holds a secondary appointment in Chemistry, so the U10 Pharmacy PIs may be reachable through this program too.
 
+### U14. [UC San Diego, Chemistry and Biochemistry PhD](https://chemistry.ucsd.edu/graduate-program/doctoral-program/admissions)
+
+- **Tier:** Lottery
+- **Deadline:** December 16, 2026
+- **Letters:** 3. The department recommends submitting the application before all letters are in. Whether letters may arrive after December 16 is not stated. With letters ready by December 14, submit the application early in December so the writers get their upload links
+- **Fee:** $155 for international applicants, no waiver from the graduate division. The department has a few fee waivers, but that request closed November 18, 2026
+- **GRE:** Not required, not used
+- **English:** IELTS 7 overall, no band minimum stated. The page says a low speaking score does not by itself disqualify an application. First-year PhD students teach for three quarters, and a non-native speaker without a high enough speaking score must pass UC San Diego's oral English exam (ELCE) before teaching
+- **Funding:** $40,000 a year, plus tuition, fees, and health insurance, for PhD students in good standing
+- **PIs to look at:**
+    - Seth Cohen (verified): design, synthesis, and evaluation of metalloenzyme inhibitors. Pioneered fragment-based drug discovery for metalloenzymes and co-founded three drug discovery startups.
+    - Thomas Hermann (verified): RNA as a drug target. Founding co-director of the UC San Diego Center for Drug Discovery Innovation, formerly at Anadys Pharmaceuticals.
+    - Fleur Ferguson (listed in the chemical biology track): joint appointment in Chemistry and the Skaggs School of Pharmacy.
+
 ## Dropped or parked
 
 - **[C7 Queen's, Chemistry PhD](https://www.chem.queensu.ca/node/524).** Parked. No chemistry-led medicinal chemistry PI confirmed. Avena Ross studies how marine bacteria make natural products, with training in microbiology and molecular biology. Fee $120, IELTS 7, international PhD students pay domestic tuition.
@@ -394,13 +409,24 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 - **[Wisconsin–Madison, Chemistry PhD](https://guide.wisc.edu/graduate/chemistry/chemistry-phd/).** Dropped. Deadline December 1.
 - **[Kansas, Chemistry PhD](https://chem.ku.edu/graduate-admissions/how-to-apply).** Parked. Teaching assistantships need IELTS speaking 7, and his is 6.5. A research assistantship has no such bar, so it works only if a PI funds him as an RA from the start. The timing works: priority deadline December 1, 2026, later applications still considered. Stipend at least $27,000 a year for five years. Tuition is covered by the university or the mentor. Ask a PI before paying a fee.
 - **[McGill, Pharmacology PhD](https://www.mcgill.ca/pharma/node/1039).** Parked. The international deadline (January 15) works, but the department is pharmacology-led, and a conditional offer comes with the task of finding your own supervisor and funding. McGill Chemistry (C1) covers the same drug-design labs with guaranteed funding. Revisit only if a pharmacology PI with a chemistry-led lab turns up.
+- **[UC Berkeley, Chemistry PhD](https://chemistry.berkeley.edu/node/425).** Dropped. Deadline December 1, with letters due the same day (page shows the previous cycle).
+- **[UCLA, Chemistry PhD](https://www.chemistry.ucla.edu/how-apply/).** Dropped. Deadline December 1, and letters must be uploaded by then.
+- **[UCSF, Chemistry and Chemical Biology PhD](https://ccb.ucsf.edu/admissions).** Dropped. Application and all supporting materials due December 1, 2026.
+- **[UCSF, Pharmaceutical Sciences and Pharmacogenomics PhD](https://pspg.ucsf.edu/admissions).** Dropped. Deadline December 1, 2026.
+- **[UC Santa Barbara, Chemistry and Biochemistry PhD](https://chem.ucsb.edu/graduate/prospective-students/application-instructions).** Dropped. Deadline December 1, and the completed application must be in by then for any funding.
+- **[UC Davis, Chemistry PhD](https://chemistry.ucdavis.edu/node/2791).** Dropped. Deadline December 1 (page shows an older cycle).
+- **[UC Irvine, Pharmacological Sciences PhD (Medicinal Chemistry track)](https://pharmsci.uci.edu/?p=6274).** Dropped. Deadline December 1, 2026. Teaching assistants also need IELTS speaking 8.
+- **[UC Irvine, Chemistry PhD](https://chem.uci.edu/graduate/prospective-students).** Dropped. First-year students are funded as teaching assistants, and UC Irvine's TA English policy asks for IELTS speaking 8.
+- **[UC Santa Cruz, Chemistry and Biochemistry PhD](https://www.gradadmissions.ucsc.edu/chem).** Dropped. International teaching assistants need IELTS speaking 8, and drug-design fit is weak.
+- **[UC Riverside, Chemistry PhD](https://chem.ucr.edu/graduate-program/how-to-apply-checklist).** Parked. Applications should be in by December 1, 2026, and later ones are reviewed only if space remains. Guaranteed minimum salary $45,000. Fee $155. The page mentions only the TOEFL, not IELTS. Worth one email asking whether a mid-December application with IELTS is still reviewed.
+- **[UC Merced, Chemistry and Biochemistry PhD](https://chemistry.ucmerced.edu/node/14).** Parked. Priority deadline December 1, 2026. Last cycle's general deadline was January 15. No drug-design PI identified.
 - **Montréal and Laval.** Not researched. Both teach primarily in French.
 
 ## Provisional sort
 
 The Tier column is my judgment, not a verified fact. "Safety" follows the criteria file: three papers from an MSc put him near the top of the pool. Canadian safeties are applied to only after a PI says yes.
 
-**Fees.** Verified fees add up to CAD 1,322.88 for ten Canadian programs (all except Victoria) and USD 790 for ten US programs (all except Iowa Pharmacy). Picking 10 to 12 from this list lands near the $1,200 budget only if the higher Canadian fees are paid after a PI says yes. UBC Pharmaceutical Sciences ($168.25) is above the $160 line.
+**Fees.** Verified fees add up to CAD 1,322.88 for ten Canadian programs (all except Victoria) and USD 945 for eleven US programs (all except Iowa Pharmacy). Picking 10 to 12 from this list lands near the $1,200 budget only if the higher Canadian fees are paid after a PI says yes. UBC Pharmaceutical Sciences ($168.25) is above the $160 line.
 
 ## Timeline
 
@@ -448,8 +474,14 @@ One action per line. Dates without a year on the program page are assumed to be 
 - [ ] Email Jeremy Wulff (Victoria).
 - [ ] Email Ed Krol (Saskatchewan).
 - [ ] Email Florence Williams (Iowa Chemistry).
+- [ ] Email Seth Cohen (UC San Diego).
+- [ ] Email Thomas Hermann (UC San Diego).
 
 Each PI email asks two things: is there an opening for fall 2027, and will the offer cover tuition as well as the stipend.
+
+**By December 4, 2026**
+
+- [ ] Submit UC San Diego Chemistry, so the letter writers get their upload links.
 
 **December 14, 2026**
 
@@ -458,6 +490,7 @@ Each PI email asks two things: is there an opening for fall 2027, and will the o
 **December 15, 2026**
 
 - [ ] Submit Kentucky.
+- [ ] Confirm all three UC San Diego letters show as received (deadline December 16).
 - [ ] Submit Kansas, to make its priority date.
 
 **By January 1, 2027**
@@ -526,6 +559,7 @@ Pages read on November 30, 2026. Program admissions pages are linked from each p
 - Purdue: [application fee](https://purdue.edu/academics/ogsps/admissions/how-to-apply/apply-fee.html), [Chemistry FAQ](https://www.chem.purdue.edu/faq/), [graduate requirements](https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/medicinal-chemistry-and-molecular-pharmacology), [Flaherty](https://www.mcmp.purdue.edu/faculty/dflaher), [MCMP faculty by area](https://www.mcmp.purdue.edu/faculty/disease-area/cancer)
 - Utah: [ITA clearance for TA tuition benefit](https://mech.utah.edu/?p=1210317), [Chemistry teaching fellowships](https://chem.utah.edu/graduate/application.php), [Looper](https://chem.utah.edu/directory/looper), [Rainier](https://chem.utah.edu/directory/rainier/research-group)
 - Mississippi: [graduate application fee](https://gradschool.olemiss.edu/prospective-students/overview-of-application-process), [GRE](https://pharmacy.olemiss.edu/medchem/?p=6), [Colby](https://olemiss.edu/profiles/dacolby.php), [Doerksen](https://olemiss.edu/bms/research/)
+- UC San Diego: [application fee](https://grad.ucsd.edu/admissions/admission-faq/faq-application-fee.html), [Chemistry funding](https://chemistry.ucsd.edu/node/19), [teaching requirement](https://www-chem.ucsd.edu/graduate-program/ta.html), [Cohen](https://www-chem.ucsd.edu/faculty/profiles/cohen_seth_m.html), [Hermann](https://chem-web.ucsd.edu/faculty/profiles/hermann_thomas_c.html), [chemical biology faculty](https://www-chem.ucsd.edu/graduate-program/program-tracks/chemical-biology-inc.html)
 - Iowa: [Chemistry admissions](https://chem.uiowa.edu/graduate/admissions), [Chemistry funding](https://chem.uiowa.edu/graduate/for-prospective-phd-students), [Graduate College English evaluation](https://grad.uiowa.edu/node/956), [Williams](https://chem.uiowa.edu/node/1011), [Martin](https://chem.uiowa.edu/node/796), [Kerns in Chemistry](https://chem.uiowa.edu/node/2111), [Pharmacy how to apply](https://pharmacy.uiowa.edu/node/956), [Kerns](https://pharmacy.uiowa.edu/people/robert-kerns), [Jin](https://pharmacy.uiowa.edu/directory/person/zhendong-jin)
 - Michigan State: [graduate application fee](https://grad.msu.edu/apply/online.aspx%20), [Chemistry English requirement](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/English%20Language%20Proficiency%20Requirements.aspx), [Chemistry FAQ](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/General-Admissions-FAQs.aspx), [faculty list](https://www.chemistry.msu.edu/faculty-research/faculty-members/)
 - Kansas State: [Chemistry admissions](https://www.k-state.edu/chem/student-success/graduate_students/admissions/index.html)

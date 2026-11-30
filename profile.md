@@ -13,7 +13,7 @@ Medicinal chemist with a research MSc from Tel Aviv University, three coauthored
 | Tel Aviv University, School of Chemistry | MSc in Chemistry, research track, medicinal chemistry; supervisor Micha Fridman | 2023 to 2026 | Degree completed. Full funding with stipend, plus a fellowship on top (name to confirm) |
 | Moscow State University, Chemistry Department, Division of Medicinal Chemistry | Specialist program in chemistry (five-year degree) | 2017 to 2022 | Left after five years because of the war, no degree. TAU recognized the coursework |
 
-GPA: MSc average 89/100 (Tel Aviv University). Undergraduate-level GPA: above 3.0 on a 4.0 scale for certain, probably above 3.5 (self-reported, to confirm from transcripts).
+GPA: MSc average 89/100 (Tel Aviv University). Undergraduate-level average at MSU: about 4.3 out of 5.
 
 ## Publications
 
@@ -62,7 +62,7 @@ The group's question: where antifungal molecules go inside a fungal cell, and ho
 - **Citizenship:** Russian. Visa processing and some countries' sanctions-era rules apply. Canadian study permit for a funded PhD is routine; US F-1 is slower and sometimes refused.
 - **No bachelor's degree.** The MSc is the qualifying credential. Canadian PhDs are entered from a thesis master's by design. US graduate schools admit on a bachelor's and usually accept the MSc, but may ask.
 - **Funding:** needs a fully funded position (stipend plus tuition). Cannot self-fund any part.
-- **Recommendation letters:** three available; writers need about two weeks from the request. As of Nov 30, 2026, letters can be in hand by mid-December.
+- **Recommendation letters:** three available, one from the MSc supervisor Micha Fridman. All three will be in hand by December 14, 2026.
 - **Budget for application fees:** about $1,200 total, up to $1,500 if spread over several months. Paid by Nadya.
 - **Payment:** needs a non-Russian credit card for fees (to confirm he has one).
 - **Prior attempts:** applied to European PhD positions earlier without success, probably with weaker materials than the current ones.

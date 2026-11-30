@@ -22,13 +22,13 @@ Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. This is 
 - He has a non-Russian credit card for fees.
 - IELTS taken in 2026, so it stays inside every 24-month validity window through fall 2027 entry.
 - MSc grade average 89/100 (Tel Aviv University). This clears every published minimum on the list: 3.0/4.0 (McGill, Kansas, Minnesota, Utah), 3.3 (Calgary), B+ around 75 to 79% (UBC, Queen's, Waterloo, Saskatchewan). How each school converts an Israeli 100-point scale is not verified.
+- Undergraduate-level average about 4.3 out of 5 (Moscow State, no degree awarded).
+- One letter writer is his MSc supervisor, Micha Fridman, as Toronto, Victoria, and Calgary require.
+- All three letters will be in by December 14, 2026. Kentucky (due December 15) stays on the list.
+
+No open questions remain from the applicant side. The open items are the program-side confirmations in the timeline.
 
 **One thing to ask the US programs.** US first-year funding is often a teaching assistantship, and many US universities set their own spoken-English bar for international TAs. Some let a student meet it with an on-campus speaking assessment instead of a test score, and some take an English-taught degree into account. I did not check either for any US program. His MSc was taught in English, so each email asks both questions.
-
-**Open questions for Nadya and Ivan**
-
-- Whether one letter writer is the MSc supervisor. Toronto, UVic, and Calgary ask for it.
-- Kentucky's deadline is December 15, 2026. Letters are due "about December 14." Kentucky only works if the writers are on time or it takes letters a few days late (not stated on its page).
 
 ## Canada
 
@@ -116,7 +116,7 @@ One action per line. Dates without a year on the program page are assumed to be 
 - [ ] Email UBC Pharmaceutical Sciences graduate office.
 - [ ] Email Kansas Medicinal Chemistry graduate office.
 - [ ] Email Minnesota Medicinal Chemistry graduate office.
-- [ ] Email Kentucky Pharmaceutical Sciences graduate office. Ask also whether letters may arrive a few days after December 15.
+- [ ] Email Kentucky Pharmaceutical Sciences graduate office.
 
 **December 1 to 4, 2026: TA funding and English, one email per US program**
 
@@ -149,11 +149,10 @@ Each PI email asks two things: is there an opening for fall 2027, and will the o
 **December 14, 2026**
 
 - [ ] Confirm all three letters are in hand.
-- [ ] Decide whether Kentucky (due December 15) is feasible.
 
 **December 15, 2026**
 
-- [ ] Submit Kentucky, if the letters are in.
+- [ ] Submit Kentucky.
 - [ ] Submit Kansas, to make its priority date.
 
 **By January 1, 2027**

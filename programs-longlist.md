@@ -1,6 +1,6 @@
 # PhD programs for fall 2027: long list
 
-Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 27 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
+Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (22 programs kept, 27 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
 
 ## How to read this
 
@@ -218,6 +218,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 | U9 | **[Mississippi, Pharmaceutical Sciences PhD, Medicinal Chemistry](https://pharm.olemiss.edu/bms/?p=26)** | February 1 | 60 | Safety |
 | U10 | **[Iowa, Pharmacy PhD, Drug Discovery and Experimental Therapeutics](https://grad.admissions.uiowa.edu/node/1196)** | February 1 priority (last cycle) | not verified | Safety |
 | U11 | **[Michigan State, Chemistry PhD](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply)** | December 1, 2026, later if space | 75 | Reserve |
+| U13 | **[Iowa, Chemistry PhD](https://chem.uiowa.edu/graduate/admissions)** | January 1 | 100 | Target |
 
 ### U1. [Kansas, Medicinal Chemistry PhD](https://medchem.ku.edu/apply)
 
@@ -350,6 +351,20 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 - **PIs to look at:**
     - Babak Borhan (verified, also the graduate admissions director): synthetic and bioorganic chemistry. Fit to drug design is weak.
 
+### U13. [Iowa, Chemistry PhD](https://chem.uiowa.edu/graduate/admissions)
+
+- **Tier:** Target
+- **Deadline:** January 1 (no year on page). Applications in by then have the best chance of admission and aid
+- **Letters:** 3. No separate letter date on the page
+- **Fee:** $100 for international applicants
+- **GRE:** Not required
+- **English:** IELTS 7.0, no band below 6.0. All IELTS submitters take an on-campus English evaluation on arrival and may be assigned English courses
+- **Funding:** PhD students with an accepted offer and in good standing typically receive a stipend, tuition remission, and health insurance. Amount not stated on the department page
+- **PIs to look at:**
+    - Florence Williams (verified): boron chemistry, organic methods, and neurotrophic small molecules. Lists medicinal chemistry and small-molecule synthesis among her interests.
+    - Dave Martin (verified): natural product synthesis with mechanism-of-action studies on neuroprotective compounds.
+    - Robert Kerns (verified) also holds a secondary appointment in Chemistry, so the U10 Pharmacy PIs may be reachable through this program too.
+
 ## Dropped or parked
 
 - **[C7 Queen's, Chemistry PhD](https://www.chem.queensu.ca/node/524).** Parked. No chemistry-led medicinal chemistry PI confirmed. Avena Ross studies how marine bacteria make natural products, with training in microbiology and molecular biology. Fee $120, IELTS 7, international PhD students pay domestic tuition.
@@ -384,7 +399,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 
 The Tier column is my judgment, not a verified fact. "Safety" follows the criteria file: three papers from an MSc put him near the top of the pool. Canadian safeties are applied to only after a PI says yes.
 
-**Fees.** Verified fees add up to CAD 1,322.88 for ten Canadian programs (all except Victoria) and USD 690 for nine US programs (all except Iowa). Picking 10 to 12 from this list lands near the $1,200 budget only if the higher Canadian fees are paid after a PI says yes. UBC Pharmaceutical Sciences ($168.25) is above the $160 line.
+**Fees.** Verified fees add up to CAD 1,322.88 for ten Canadian programs (all except Victoria) and USD 790 for ten US programs (all except Iowa Pharmacy). Picking 10 to 12 from this list lands near the $1,200 budget only if the higher Canadian fees are paid after a PI says yes. UBC Pharmaceutical Sciences ($168.25) is above the $160 line.
 
 ## Timeline
 
@@ -431,6 +446,7 @@ One action per line. Dates without a year on the program page are assumed to be 
 - [ ] Email Fraser Hof (Victoria).
 - [ ] Email Jeremy Wulff (Victoria).
 - [ ] Email Ed Krol (Saskatchewan).
+- [ ] Email Florence Williams (Iowa Chemistry).
 
 Each PI email asks two things: is there an opening for fall 2027, and will the offer cover tuition as well as the stipend.
 
@@ -446,6 +462,7 @@ Each PI email asks two things: is there an opening for fall 2027, and will the o
 **By January 1, 2027**
 
 - [ ] Submit Purdue, if kept.
+- [ ] Submit Iowa Chemistry.
 
 **By January 3, 2027**
 
@@ -508,6 +525,6 @@ Pages read on November 30, 2026. Program admissions pages are linked from each p
 - Purdue: [application fee](https://purdue.edu/academics/ogsps/admissions/how-to-apply/apply-fee.html), [Chemistry FAQ](https://www.chem.purdue.edu/faq/), [graduate requirements](https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/medicinal-chemistry-and-molecular-pharmacology), [Flaherty](https://www.mcmp.purdue.edu/faculty/dflaher), [MCMP faculty by area](https://www.mcmp.purdue.edu/faculty/disease-area/cancer)
 - Utah: [ITA clearance for TA tuition benefit](https://mech.utah.edu/?p=1210317), [Chemistry teaching fellowships](https://chem.utah.edu/graduate/application.php), [Looper](https://chem.utah.edu/directory/looper), [Rainier](https://chem.utah.edu/directory/rainier/research-group)
 - Mississippi: [graduate application fee](https://gradschool.olemiss.edu/prospective-students/overview-of-application-process), [GRE](https://pharmacy.olemiss.edu/medchem/?p=6), [Colby](https://olemiss.edu/profiles/dacolby.php), [Doerksen](https://olemiss.edu/bms/research/)
-- Iowa: [Pharmacy how to apply](https://pharmacy.uiowa.edu/node/956), [Kerns](https://pharmacy.uiowa.edu/people/robert-kerns), [Jin](https://pharmacy.uiowa.edu/directory/person/zhendong-jin)
+- Iowa: [Chemistry admissions](https://chem.uiowa.edu/graduate/admissions), [Chemistry funding](https://chem.uiowa.edu/graduate/for-prospective-phd-students), [Graduate College English evaluation](https://grad.uiowa.edu/node/956), [Williams](https://chem.uiowa.edu/node/1011), [Martin](https://chem.uiowa.edu/node/796), [Kerns in Chemistry](https://chem.uiowa.edu/node/2111), [Pharmacy how to apply](https://pharmacy.uiowa.edu/node/956), [Kerns](https://pharmacy.uiowa.edu/people/robert-kerns), [Jin](https://pharmacy.uiowa.edu/directory/person/zhendong-jin)
 - Michigan State: [graduate application fee](https://grad.msu.edu/apply/online.aspx%20), [Chemistry English requirement](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/English%20Language%20Proficiency%20Requirements.aspx), [Chemistry FAQ](https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/General-Admissions-FAQs.aspx), [faculty list](https://www.chemistry.msu.edu/faculty-research/faculty-members/)
 - Kansas State: [Chemistry admissions](https://www.k-state.edu/chem/student-success/graduate_students/admissions/index.html)

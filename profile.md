@@ -13,7 +13,7 @@ Medicinal chemist with a research MSc from Tel Aviv University, three coauthored
 | Tel Aviv University, School of Chemistry | MSc in Chemistry, research track, medicinal chemistry; supervisor Micha Fridman | 2023 to 2026 | Degree completed. Full funding with stipend, plus a fellowship on top (name to confirm) |
 | Moscow State University, Chemistry Department, Division of Medicinal Chemistry | Specialist program in chemistry (five-year degree) | 2017 to 2022 | Left after five years because of the war, no degree. TAU recognized the coursework |
 
-GPA: above 3.0 on a 4.0 scale for certain, probably above 3.5 (self-reported, to confirm from transcripts).
+GPA: MSc average 89/100 (Tel Aviv University). Undergraduate-level GPA: above 3.0 on a 4.0 scale for certain, probably above 3.5 (self-reported, to confirm from transcripts).
 
 ## Publications
 
@@ -55,7 +55,7 @@ The group's question: where antifungal molecules go inside a fungal cell, and ho
 - **Characterization:** HRMS, 1H, 13C, HSQC, HMBC, COSY, NOESY/ROESY NMR (operation and analysis), IR, atomic absorption, spectrophotometry, titration, gravimetry, TLC.
 - **Biology:** BSL1 and BSL2 strain handling, MIC broth microdilution, live-cell fluorescence microscopy. Competent, but not where he wants to spend the PhD.
 - **Computational:** docking, virtual screening, SAR analysis at course level plus one undergraduate project. Programs in [language, to confirm] since high school (competitive programming olympiads, modest results). Knows the basics of coding; not a proficient programmer.
-- **Languages:** Russian (native), English (IELTS 7.5, taken in 2026).
+- **Languages:** Russian (native), English (IELTS 7.5 overall, taken in 2026: listening 8.5, reading 8.5, writing 6.5, speaking 6.5). MSc taught in English.
 
 ## Constraints that affect where he can go
 

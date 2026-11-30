@@ -20,13 +20,13 @@ Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. This is 
 
 - IELTS: listening 8.5, reading 8.5, writing 6.5, speaking 6.5, overall 7.5. Writing and speaking at 6.5 are the scores that limit him. Every band minimum published on a page read today was checked against them. Western (7 in each band) and UConn (speaking 7.0 or more for funding) fail and are dropped. Waterloo (writing 6.5, speaking 6.5) passes with no margin.
 - He has a non-Russian credit card for fees.
+- IELTS taken in 2026, so it stays inside every 24-month validity window through fall 2027 entry.
+- MSc grade average 89/100 (Tel Aviv University). This clears every published minimum on the list: 3.0/4.0 (McGill, Kansas, Minnesota, Utah), 3.3 (Calgary), B+ around 75 to 79% (UBC, Queen's, Waterloo, Saskatchewan). How each school converts an Israeli 100-point scale is not verified.
 
-**A new risk from the speaking score.** US first-year funding is often a teaching assistantship, and many US universities set their own speaking bar for international TAs. I did not check this bar for any US program. Ask each US program before paying its fee.
+**One thing to ask the US programs.** US first-year funding is often a teaching assistantship, and many US universities set their own spoken-English bar for international TAs. Some let a student meet it with an on-campus speaking assessment instead of a test score, and some take an English-taught degree into account. I did not check either for any US program. His MSc was taught in English, so each email asks both questions.
 
 **Open questions for Nadya and Ivan**
 
-- IELTS test date. Several programs accept scores for 24 months only. The profile says "2026."
-- GPA. Toronto Chemistry asks for A-minus in the master's. McGill, Kansas, and Minnesota ask for 3.0. The profile says "above 3.0, probably above 3.5, to confirm."
 - Whether one letter writer is the MSc supervisor. Toronto, UVic, and Calgary ask for it.
 - Kentucky's deadline is December 15, 2026. Letters are due "about December 14." Kentucky only works if the writers are on time or it takes letters a few days late (not stated on its page).
 
@@ -106,7 +106,6 @@ One action per line. Dates without a year on the program page are assumed to be 
 - [ ] Request letter from recommender 1.
 - [ ] Request letter from recommender 2.
 - [ ] Request letter from recommender 3.
-- [ ] Ask Ivan for his IELTS test date.
 
 **December 1 to 4, 2026: degree question (MSc, no bachelor's), one email each**
 
@@ -119,15 +118,15 @@ One action per line. Dates without a year on the program page are assumed to be 
 - [ ] Email Minnesota Medicinal Chemistry graduate office.
 - [ ] Email Kentucky Pharmaceutical Sciences graduate office. Ask also whether letters may arrive a few days after December 15.
 
-**December 1 to 4, 2026: international TA speaking bar, one email per US program**
+**December 1 to 4, 2026: TA funding and English, one email per US program**
 
-- [ ] Ask Kansas whether IELTS speaking 6.5 allows a teaching assistantship.
-- [ ] Ask Minnesota whether IELTS speaking 6.5 allows a teaching assistantship.
-- [ ] Ask Kentucky whether IELTS speaking 6.5 allows a teaching assistantship.
-- [ ] Ask Rutgers whether IELTS speaking 6.5 allows a teaching assistantship.
-- [ ] Ask Utah Chemistry whether IELTS speaking 6.5 allows a teaching assistantship.
-- [ ] Ask VCU whether IELTS speaking 6.5 allows a teaching assistantship.
-- [ ] Ask Purdue whether IELTS speaking 6.5 allows a teaching assistantship.
+- [ ] Ask Kansas whether IELTS speaking 6.5 or his English-taught MSc qualifies him for a teaching assistantship.
+- [ ] Ask Minnesota whether IELTS speaking 6.5 or his English-taught MSc qualifies him for a teaching assistantship.
+- [ ] Ask Kentucky whether IELTS speaking 6.5 or his English-taught MSc qualifies him for a teaching assistantship.
+- [ ] Ask Rutgers whether IELTS speaking 6.5 or his English-taught MSc qualifies him for a teaching assistantship.
+- [ ] Ask Utah Chemistry whether IELTS speaking 6.5 or his English-taught MSc qualifies him for a teaching assistantship.
+- [ ] Ask VCU whether IELTS speaking 6.5 or his English-taught MSc qualifies him for a teaching assistantship.
+- [ ] Ask Purdue whether IELTS speaking 6.5 or his English-taught MSc qualifies him for a teaching assistantship.
 
 **December 1 to 7, 2026: first PI emails (Canada), one each**
 

@@ -1,6 +1,6 @@
 # PhD programs for fall 2027: long list
 
-Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (22 programs kept, 27 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
+Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (22 programs kept, 28 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
 
 ## How to read this
 
@@ -393,6 +393,7 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 - **[Wisconsin–Madison, Pharmaceutical Sciences PhD (Drug Discovery core)](https://guide.wisc.edu/graduate/pharmacy-school-wide/pharmaceutical-sciences-phd).** Dropped. Deadline December 7, and the three letters must be received by then. Otherwise a strong fit: no GRE, stipend, full tuition remission, and most of the health insurance for the full PhD.
 - **[Wisconsin–Madison, Chemistry PhD](https://guide.wisc.edu/graduate/chemistry/chemistry-phd/).** Dropped. Deadline December 1.
 - **[Kansas, Chemistry PhD](https://chem.ku.edu/graduate-admissions/how-to-apply).** Parked. Teaching assistantships need IELTS speaking 7, and his is 6.5. A research assistantship has no such bar, so it works only if a PI funds him as an RA from the start. The timing works: priority deadline December 1, 2026, later applications still considered. Stipend at least $27,000 a year for five years. Tuition is covered by the university or the mentor. Ask a PI before paying a fee.
+- **[McGill, Pharmacology PhD](https://www.mcgill.ca/pharma/node/1039).** Parked. The international deadline (January 15) works, but the department is pharmacology-led, and a conditional offer comes with the task of finding your own supervisor and funding. McGill Chemistry (C1) covers the same drug-design labs with guaranteed funding. Revisit only if a pharmacology PI with a chemistry-led lab turns up.
 - **Montréal and Laval.** Not researched. Both teach primarily in French.
 
 ## Provisional sort

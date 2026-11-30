@@ -1,6 +1,6 @@
 # PhD programs for fall 2027: long list
 
-Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 24 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
+Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 26 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
 
 ## How to read this
 
@@ -375,6 +375,8 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 - **[Michigan, Medicinal Chemistry PhD](https://pharmacy.umich.edu/medchem/admissions).** Parked. Deadline December 1 (no year on page). The page does not say whether letters may arrive late, only that review waits for all documents. Everything else passes: fee $90, no GRE, IELTS 6.5, tuition, fees, health cover, and a stipend. Worth one email today asking whether letters arriving by December 14 are accepted. If yes, submit by December 1 and move it to the main list as a lottery.
 - **[Michigan, Chemistry PhD](https://prod.lsa.umich.edu/chem/graduates/phd-program/how-to-apply.html).** Dropped. Deadline December 1, with the complete application to be received by then.
 - **[Michigan, Chemical Biology PhD](https://chembio.umich.edu/about-program/phd-degree/phd-admissions).** Dropped. Deadline December 1, and the page says letters must be received by then (page shows an older cycle).
+- **[Wisconsin–Madison, Pharmaceutical Sciences PhD (Drug Discovery core)](https://guide.wisc.edu/graduate/pharmacy-school-wide/pharmaceutical-sciences-phd).** Dropped. Deadline December 7, and the three letters must be received by then. Otherwise a strong fit: no GRE, stipend, full tuition remission, and most of the health insurance for the full PhD.
+- **[Wisconsin–Madison, Chemistry PhD](https://guide.wisc.edu/graduate/chemistry/chemistry-phd/).** Dropped. Deadline December 1.
 - **Montréal and Laval.** Not researched. Both teach primarily in French.
 
 ## Provisional sort

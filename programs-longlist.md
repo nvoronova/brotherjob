@@ -1,6 +1,6 @@
 # PhD programs for fall 2027: long list
 
-Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 13 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
+Prepared November 30, 2026, from `profile.md` and `search-criteria.md`. Second verification pass done the same evening. This is the long list (21 programs kept, 17 dropped or parked) to filter down to 10 to 12. Every fact below comes from the program's, department's, or graduate school's own pages, read on November 30, 2026, unless it is marked **not verified**. Nothing comes from aggregator sites.
 
 ## How to read this
 
@@ -364,6 +364,10 @@ Fees are in US dollars. Each program name links to its admissions page. No super
 - **[Utah, Medicinal Chemistry PhD](https://bioscience.utah.edu/prospective/).** Dropped. Entry through the Bioscience programs, due December 1, 2026.
 - **[Kansas, Pharmaceutical Chemistry PhD](https://pharmchem.ku.edu/apply-phd).** Dropped. The field is formulation and analysis.
 - **[Ottawa, Chemistry PhD](https://www.uottawa.ca/study/graduate-studies/how-to-apply).** Parked. The department's graduate page gives no deadlines, fees, or requirements. The university page says all letters must be in before the program deadline.
+- **[MIT, Chemistry PhD](https://chemistry.mit.edu/academic-programs/graduate-programs/application-requirements).** Dropped. Deadline December 1, 2026, and the page says all materials, letters included, must be in by then. Otherwise it would pass: fee $90, no GRE, IELTS 7.0, full tuition and a stipend.
+- **[MIT, Chemical Engineering PhD](https://cheme.mit.edu/academics/faqs).** Dropped. Deadline December 1, with all materials due by then. The page also says a completed bachelor's degree is the educational requirement.
+- **[MIT, Biological Engineering PhD](https://oge.mit.edu/programs/biological-engineering/).** Dropped. Deadline December 1, and the labs are mostly not chemistry-led.
+- **[MIT, Computational and Systems Biology PhD](https://oge.mit.edu/programs/computational-and-systems-biology/).** Dropped. Deadline December 1, and the program is not chemistry-led.
 - **Montréal and Laval.** Not researched. Both teach primarily in French.
 
 ## Provisional sort
